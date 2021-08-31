@@ -1,5 +1,5 @@
 First step is to route the machines, change hostname, and add sudo users. 
-Routing Networks:
+### Routing Networks:
 * RW01: WAN
 * FW01
   * 1: WAN
@@ -7,7 +7,7 @@ Routing Networks:
   * 3: LAN
   * Web01: DMZ
   * Log01: Start on DMZ, move to
-* RW01
+### RW01
   * Sudo user: adduser sjohnson, usermod -aG sudo sjohnson
   * Change hostname: hostnamectl set-hostname Name, reboot. 
   * In order to set a static IP address in Ubuntu, edit the /etc/netplan/CONFIGFILENAME.yaml
@@ -17,7 +17,7 @@ Routing Networks:
   * Set a static route to the DMZ: Edit the connection properties in Ubuntu settings
     * add a route under the IPV4 Settings tab and using the Routes button. 
     * Use the DMZ gateway and network info. 
-* FW01
+### FW01
   * Setting hostname: configure, set system host-name NAME, commit, save, exit
   * Interface assignment:
     * Check to see if interfaces have dhcp enabled. If so, run: delete interfaces ethernet INTER address dhcp
@@ -40,7 +40,7 @@ Routing Networks:
     * commit
     * save
 
-* Web01
+### Web01
   * Change Hostname, add sudo user, reboot. 
   * Network: 
     * edit /etc/sysconfig/network-scripts/'network adapter'
@@ -58,7 +58,7 @@ Routing Networks:
     * Message should appear on log. 
   
 
-* Log01
+### Log01
  * Change Hostname, add sudo user, reboot. 
   * Network: 
     * edit /etc/sysconfig/network-scripts/'network adapter'
