@@ -1,12 +1,12 @@
 First step is to route the machines, change hostname, and add sudo users. 
 ### Routing Networks:
-* RW01: WAN
+* RW01: WAN 10.0.17.28
 * FW01
-  * 1: WAN
-  * 2: DMZ
-  * 3: LAN
-  * Web01: DMZ
-  * Log01: Start on DMZ, move to
+  * 1: WAN 10.0.17.128
+  * 2: DMZ 172.16.50.2
+  * 3: LAN 172.16.150.2
+* Web01: DMZ 172.16.50.3
+* Log01: Start on DMZ 172.16.50.5
 ### RW01
   * Sudo user: adduser sjohnson, usermod -aG sudo sjohnson
   * Change hostname: hostnamectl set-hostname Name, reboot. 
