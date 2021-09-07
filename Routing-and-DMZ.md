@@ -72,4 +72,4 @@ First step is to route the machines, change hostname, and add sudo users.
     * edit the /etc/rsyslog.conf file to receive traffic over prots 514 tcp and udp. 
       * Uncomment the lines under UPD and TCp syslog reception. 
       * Restart Rsyslog
-  * 
+ 
