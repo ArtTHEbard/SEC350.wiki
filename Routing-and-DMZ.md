@@ -6,7 +6,7 @@ First step is to route the machines, change hostname, and add sudo users.
   * 2: DMZ 172.16.50.2
   * 3: LAN 172.16.150.2
 * Web01: DMZ 172.16.50.3
-* Log01: Start on DMZ 172.16.50.5
+* Log01: Start on DMZ 172.16.50.5, move to MGMT Network. 
 ### RW01
   * Sudo user: adduser sjohnson, usermod -aG sudo sjohnson
   * Change hostname: hostnamectl set-hostname Name, reboot. 
