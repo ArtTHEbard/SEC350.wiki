@@ -12,3 +12,5 @@ Course IP addresses:
 ### Network Map
 
 ![](https://github.com/ArtTHEbard/SEC350/blob/main/Week%202%20-Architecture.drawio.png)
+
+[IP Assignments](https://docs.google.com/spreadsheets/d/13TscwXTPDMZbWl0KO3qu4mLgk5xA7K0eHqFb7-4mDdQ/edit#gid=0)
