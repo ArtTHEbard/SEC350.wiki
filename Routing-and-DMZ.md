@@ -36,6 +36,8 @@ First step is to route the machines, change hostname, and add sudo users.
     * set nat source rule 10 translation address masquerade
     * commit
     * save
+  * NAT destination rules
+    * 
   * Configure DNS Forwarding
     * set service dns forwarding listen-address 172.16.50.2
     * set service dns forwarding allow-from 172.16.50.0/29
