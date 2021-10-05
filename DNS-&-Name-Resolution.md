@@ -45,3 +45,4 @@
     * Create a LAN-to-DMZ to allow source 172.16.200.11 with udp 53
     * Adjust DNS forwarding
       * `set service dns forwarding domain sec350.local server 172.16.200.11`
+* Change Rsyslog Configs to hostnames
