@@ -1,3 +1,5 @@
+## Basic Config
+[[Routing and DMZ]
 ## Firewall Configs
 ### DMZ-To-WAN
 ![](https://github.com/ArtTHEbard/SEC350/blob/main/dmzwan.PNG)
