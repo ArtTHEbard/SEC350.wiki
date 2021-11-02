@@ -47,7 +47,7 @@
 * Copy public key: `sudo cp cacert.pub web01.cert web01.key /etc/httpd/ssl/`
 * Secure folder:
   * `sudo chown -R root:apache /etc/httpd/ssl`
-  * `sudo chown 640 /etc/httpd/ssl/*`
+  * `sudo chmod 640 /etc/httpd/ssl/*`
   * `sudo ls -l /etc/httpd/ssl/`
 * Modify `/etc/httpd/conf.d/ssl.conf` to reference these new files. 
   * Uncomment "SSLCertificateChainFile"
