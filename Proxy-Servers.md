@@ -32,6 +32,18 @@
   * edit the /etc/squid/squid.conf file
   * Make a backup first
   * OR pull the school file: `wget  http://10.0.17.3/sec350/sec350-squid.conf`
+```
+Notice the Logging, ACL and Rules labeled <SEC350 XXX.  We define:
+A copy of the Squid access log will be written to syslog as local7.info
+ACL for the dmz source addresses
+ACL for the lan source addresses
+ACL that shows the base domain for centos updates
+ACL that defines the domain for our neighbor, UVM
+Rule that first denies all traffic to UVM
+Rule that allows the LAN to use http
+Rule that allows the DMZ to only have http access to centos.org
+After you complete your squid configuration, make sure you restart the squid service. (and enable if you have not done so already).
+```
 * Restart and enable squid
 ### Push Logs
 * Set Proxy logs to send to log01
